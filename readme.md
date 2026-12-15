@@ -12,6 +12,14 @@ Escreva códigos que humanos consigam entender.
 
 Fique a vontade para fazer modificaçoes nos serviços, comentários em código, estrutura, mas seja objetivo.
 
+## Setup
+
+Copie `.env.example` para `.env` e substitua os placeholders por valores locais. Não commite o arquivo `.env`.
+
+```bash
+cp .env.example .env
+```
+
 ## teste1.js
 
 GET em /user 
